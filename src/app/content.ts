@@ -127,6 +127,21 @@ export const story = {
         "Thương em nhiều ♡",
       ],
     },
+    {
+      date: "14.12.2026",
+      source: "one-month-together-letter",
+      title: "Tháng đầu tiên bên vợ iu",
+      excerpt: "Một tháng không dài, nhưng với anh là cả một trời yêu thương ♡",
+      from: "TỪ ANH, GỬI EM",
+      signature: "TP.HCM, 14/12/2026\nBình An",
+      paragraphs: [
+        "Dear Vợ iu ♡",
+        "Vậy là mình yêu nhau tròn một tháng rồi đó vợ iu ^^ Một tháng không dài, nhưng với anh là cả một trời yêu thương. Anh vui vì được gọi em là vợ iu. Anh mong những ngày tháng sau này, dù có chuyện gì, hai đứa mình vẫn luôn có nhau và thương nhau như bây giờ.",
+        "Anh biết mình có lúc vụng về, ít nói nên phản ứng chưa tốt. Nhưng anh thương em thật lòng và sẽ cố gắng để em luôn cảm nhận được điều đó, không phải thấy mình thiệt thòi.",
+        "Anh mong những món quà anh gửi sẽ thay anh ở bên em những khi anh chưa thể ở cạnh. Mỗi lần nhìn thấy chúng, em nhớ tới anh xíu xíu nha, nhớ là anh luôn thương vợ iu nhiều lắm ^^",
+        "Anh thương em rất nhiều, vợ iu ♡",
+      ],
+    },
   ],
   teachersLetter,
 } as const;
